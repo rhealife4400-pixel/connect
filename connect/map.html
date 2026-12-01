@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Map and meeting points | Connect</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="map.html">
+  <div id="nav" style="display:contents"></div>
+
+  <main>
+
+    <section class="container section">
+      <h1>People and teams around the world</h1>
+      <p class="lead">Spin the Earth to see who is hiring and where. Tap a company to see its open role.</p>
+      <br>
+      <div class="planet">
+        <div class="map-inner" id="world-map"></div>
+        <div class="map-caption" aria-live="polite"><div class="row" id="caption"><strong>Drag the Earth to explore, then tap a pin.</strong></div></div>
+        <div class="legend"><span>People looking for work</span><span class="sq">Companies hiring</span></div>
+      </div>
+    </section>
+
+    <section class="container" id="meet">
+      <h2>Find an easy place to meet</h2>
+      <p class="lead">The quickest places for both of you appear first. You can also choose a video call. Places and travel times are examples for now.</p>
+      <div class="meet-layout">
+        <div class="card">
+          <div class="form-row">
+            <div><label for="meet-company">Meeting with</label><select id="meet-company"></select></div>
+            <div><label for="meet-type">Type of place</label><select id="meet-type"></select></div>
+          </div>
+          <div id="spots"></div>
+        </div>
+        <div>
+          <svg class="route-map" id="route-map" viewBox="0 0 420 300" role="img" aria-label="Simple drawing of the route to the meeting point"></svg>
+          <form class="card" id="meet-form" style="margin-top:16px">
+            <div class="form-row">
+              <div><label for="meet-date">Day</label><input type="date" id="meet-date" required></div>
+              <div><label for="meet-time">Time</label><input type="time" id="meet-time" required></div>
+            </div>
+            <button class="btn btn-pink">Suggest this meeting</button>
+            <p class="notice" id="meet-result" role="status" hidden></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/map.js"></script>
+  <script src="js/meet.js"></script>
+</body>
+</html>

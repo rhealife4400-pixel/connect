@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Your matches | Connect</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="matches.html">
+  <div id="nav" style="display:contents"></div>
+
+  <main>
+
+    <section class="container section">
+      <h1>Your matches</h1>
+      <p class="lead">You both said yes. Now say hello and find a time to meet.</p>
+      <br>
+      <div class="card center" id="no-matches" hidden>
+        <h2>No matches yet</h2><p>When a company you like likes you back, it will appear here.</p>
+        <div class="btn-row"><a class="btn btn-pink" href="discover.html">Find jobs</a></div>
+      </div>
+      <div class="chat-layout" id="chat">
+        <div id="match-list"></div>
+        <div class="card chat-window">
+          <div class="row" id="chat-head"></div>
+          <div class="messages" id="messages" aria-live="polite"></div>
+          <form class="chat-form" id="chat-form">
+            <input id="chat-input" aria-label="Your message" placeholder="Write a message" autocomplete="off" required>
+            <button class="btn btn-blue">Send</button>
+          </form>
+        </div>
+      </div>
+      <h2 style="margin-top:40px">Waiting for a reply</h2>
+      <div class="chips" id="waiting"></div>
+    </section>
+  </main>
+
+  <div id="footer"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/matches.js"></script>
+</body>
+</html>

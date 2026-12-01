@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Join and CV check | Connect</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="verify.html">
+  <div id="nav" style="display:contents"></div>
+
+  <main>
+
+    <section class="container section">
+      <h1>Join Connect with a checked CV</h1>
+      <p class="lead">Create your profile and add your CV. Before you go live, a real person on our team reviews it.</p>
+      <ol class="steps">
+        <li class="card"><h3>You send it</h3><p>Add a few details and upload your CV as a PDF or Word file.</p></li>
+        <li class="card"><h3>We check it</h3><p>We look at your education, experience and certificates. We may ask you for proof.</p></li>
+        <li class="card"><h3>You go live</h3><p>Once approved, your profile gets a "CV checked" badge. If we need changes, we explain what to fix.</p></li>
+      </ol>
+      <div class="grid-2" style="margin-top:34px">
+        <form class="card" id="cv-form">
+          <h2>Create your profile</h2>
+          <div class="form-row">
+            <div><label for="name">Your name</label><input id="name" required autocomplete="name"></div>
+            <div><label for="email">Email</label><input id="email" type="email" required autocomplete="email"></div>
+          </div>
+          <div class="field"><label for="my-city">City</label><select id="my-city"></select></div>
+          <div class="field"><label>Your skills</label><div class="chips" id="my-skills"></div></div>
+          <div class="upload"><label for="cv-file">Upload your CV (PDF or Word, up to 5 MB)</label>
+            <input type="file" id="cv-file" accept=".pdf,.doc,.docx" required></div>
+          <br>
+          <label class="check"><input type="checkbox" id="truth" required>Everything in my CV is true.</label>
+          <div class="btn-row"><button class="btn btn-pink">Send for checking</button></div>
+          <p class="notice" id="cv-message" role="status" hidden></p>
+        </form>
+        <div class="card" style="align-self:start">
+          <h2>Your CV's progress</h2>
+          <ul class="status" id="cv-status">
+            <li class="now">Waiting for your CV</li><li>Received</li><li>Being checked by our team</li><li>Approved, badge added</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/forms.js"></script>
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Connect</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="index.html">
+  <div id="nav" style="display:contents"></div>
+
+  <main>
+
+    <!-- HERO: headline + the world map -->
+    <section class="hero container">
+      <div class="hero-text">
+        <div class="pairing"><span class="faces" id="pair-faces"></span><span><strong>Mariam</strong> and <strong>Nile Pixel</strong> just matched<br><span class="small">Example match</span></span></div>
+        <h1>Your next team is one swipe away</h1>
+        <p class="lead">Connect introduces people looking for work to companies with open roles. See the jobs that suit you, say yes to the ones you like, and meet the people behind them.</p>
+        <div class="btn-row">
+        <a class="btn btn-main" href="discover.html">Find jobs</a>
+        <a class="btn btn-yellow" href="companies.html">Hire people</a>
+      </div>
+      </div>
+      <div class="planet">
+        <div class="map-inner" id="world-map"></div>
+        <div class="map-caption" aria-live="polite">
+          <div class="row" id="caption"><strong>Drag the Earth to explore. Tap a face or a company to say hello.</strong></div>
+          <a class="btn btn-mint" href="map.html">Plan a meetup</a>
+        </div>
+        <div class="legend"><span>People looking for work</span><span class="sq">Companies hiring</span></div>
+      </div>
+    </section>
+
+    <!-- VERIFYING CVs -->
+    <section class="section verify-band">
+      <div class="container verify-layout">
+        <div>
+          <h2>Verifying CVs, so trust comes first</h2>
+          <p class="lead">Before any profile goes live, someone on our team reads the CV and checks the details. Companies can feel confident about who they meet, and your real experience gets the attention it deserves.</p>
+          <div class="btn-row"><a class="btn btn-blue" href="verify.html">Get your CV checked</a></div>
+        </div>
+        <div class="stamp">CV checked<b>&#10003;</b>by our team</div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="section container">
+      <h2>Three steps to your first hello</h2>
+      <ol class="steps">
+        <li class="card"><h3>Share your story</h3><p>Add your skills and CV. Our team checks it before your profile goes live.</p></li>
+        <li class="card"><h3>Swipe with purpose</h3><p>Choose the skills you have and the support you need. Swipe right on roles you like. When the company likes you back, you match.</p></li>
+        <li class="card"><h3>Meet in the middle</h3><p>Pick a spot that is easy for both of you to reach, or start with a video call.</p></li>
+      </ol>
+    </section>
+
+    <!-- OPEN JOBS -->
+    <section class="container">
+      <h2>Teams that are hiring</h2>
+      <div class="grid-3" id="featured"></div>
+    </section>
+
+    <!-- TWO SIDES -->
+    <section class="section container grid-2">
+      <div class="split-cta people"><h2>Ready for your next role?</h2><p>Tell us what you can do, and see how closely each job matches your skills.</p>
+        <div class="btn-row"><a class="btn" href="verify.html">Create your profile</a></div></div>
+      <div class="split-cta business"><h2>Growing your team?</h2><p>Share your open role and meet applicants whose CVs our team has already checked.</p>
+        <div class="btn-row"><a class="btn" href="companies.html">Post a job</a></div></div>
+    </section>
+  </main>
+
+  <div id="footer"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/map.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Swipe jobs | Connect</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="discover.html">
+  <div id="nav" style="display:contents"></div>
+
+  <main>
+
+    <section class="container section">
+      <h1>Find a job that fits you</h1>
+      <p class="lead">Like what you see? Swipe right. Not for you? Swipe left. The buttons and arrow keys work too.</p>
+      <br>
+      <div class="swipe-layout">
+        <form class="card filters" id="filters">
+          <fieldset><legend>Skills I have</legend><div class="chips" id="skill-filter"></div><p class="small">We use these to show how well each job matches you.</p></fieldset>
+          <fieldset><legend>Things I need</legend><div class="chips" id="need-filter"></div><p class="small">You'll only see jobs that offer these.</p></fieldset>
+          <fieldset><label for="field">Field</label><select id="field"></select></fieldset>
+          <fieldset><label for="level">Level</label><select id="level"></select></fieldset>
+          <fieldset><label for="city">City</label><select id="city"></select></fieldset>
+          <fieldset><legend>Work style</legend>
+            <label class="check"><input type="checkbox" name="mode" value="Remote">Remote</label>
+            <label class="check"><input type="checkbox" name="mode" value="Hybrid">Hybrid</label>
+            <label class="check"><input type="checkbox" name="mode" value="On-site">On-site</label></fieldset>
+          <fieldset><label for="salary">Minimum monthly pay: <span id="salary-value">$0</span></label>
+            <input type="range" id="salary" min="0" max="4000" step="200" value="0"></fieldset>
+          <button type="button" class="btn" id="reset">Clear filters</button>
+        </form>
+
+        <div class="swipe-area">
+          <p class="center" id="count" aria-live="polite"></p>
+          <div class="deck" id="deck"></div>
+          <div class="swipe-buttons">
+            <button class="btn" id="undo">Undo</button>
+            <button class="btn btn-pink" id="pass">&#10005; Pass</button>
+            <button class="btn btn-mint" id="like">&#10003; Interested</button>
+          </div>
+          <p class="center small" id="swipe-message" aria-live="polite" style="margin-top:14px"></p>
+        </div>
+      </div>
+    </section>
+
+    <div class="popup" id="popup" role="dialog" aria-modal="true" aria-labelledby="popup-title" hidden>
+      <div class="card">
+        <h2 id="popup-title">It's a match!</h2>
+        <div class="pair" id="pair"></div>
+        <p id="popup-text"></p>
+        <div class="btn-row" style="justify-content:center">
+          <a class="btn btn-yellow" id="popup-meet" href="map.html">Plan a meeting</a>
+          <button class="btn" id="popup-close">Keep swiping</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div id="footer"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/swipe.js"></script>
+</body>
+</html>

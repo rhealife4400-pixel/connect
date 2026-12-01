@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>For companies | Connect</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="companies.html">
+  <div id="nav" style="display:contents"></div>
+
+  <main>
+
+    <section class="container section">
+      <h1>Meet your next great teammate</h1>
+      <p class="lead">Tell people about your open role. Our team checks applicants' CVs first, so you can focus on getting to know them.</p>
+      <div class="grid-2" style="margin-top:34px">
+        <form class="card" id="job-form">
+          <h2>Post a job</h2>
+          <div class="field"><label for="job-company">Company name</label><input id="job-company" required></div>
+          <div class="field"><label for="job-role">Job title</label><input id="job-role" required></div>
+          <div class="form-row">
+            <div><label for="job-city">City</label><select id="job-city"></select></div>
+            <div><label for="job-mode">Work style</label><select id="job-mode"><option>Remote</option><option>Hybrid</option><option>On-site</option></select></div>
+          </div>
+          <div class="field"><label>Skills you need</label><div class="chips" id="job-skills"></div></div>
+          <div class="field"><label>What you offer</label><div class="chips" id="job-offers"></div></div>
+          <button class="btn btn-yellow">Preview my job card</button>
+        </form>
+        <div>
+          <h2>How people will see it</h2>
+          <div class="card job-card" id="job-preview" aria-live="polite"><p>Fill in the form and your job card will appear here.</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/forms.js"></script>
+</body>
+</html>
